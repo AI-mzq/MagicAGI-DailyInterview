@@ -28,6 +28,9 @@ DIRECTIONS = [
     ("embodied-ai", "具身智能", "🦾"),
     ("llm", "大模型", "🧠"),
     ("ai-infra", "模型部署推理", "🔧"),
+    ("ai-image-video", "AI 图像与视频创作", "🎨"),
+    ("multimodal", "多模态", "🌈"),
+    ("digital-human", "AI 数字人", "🧑‍💻"),
 ]
 
 FRONT_MATTER_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.S)
