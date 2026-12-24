@@ -81,9 +81,10 @@ def render(by_dir: dict[str, list[dict]]) -> str:
             lines.append("")
             continue
         for it in items:
-            issue = f"第 {it['issue']} 天 · " if it["issue"] not in (None, "") else ""
+            issue = str(it["issue"]) if it["issue"] not in (None, "") else ""
+            label = f"第 {issue} 天" if issue else str(it["date"])
             tags = "、".join(it["tags"]) if it["tags"] else ""
-            line = f"- **{issue}{it['date']}**" + (f" · {tags}" if tags else "") + f" · [`{it['path']}`]({it['path']})"
+            line = f"- [{label}]({it['path']})" + (f" · {tags}" if tags else "")
             lines.append(line)
             for q in it["questions"]:
                 lines.append(f"  - {q}")

@@ -9,7 +9,7 @@
 <!-- INDEX:START -->
 ### 🤖 AI Agent（`ai-agent/`）
 
-- **第 1 天 · 2026-12-24** · Agent 概念、规划模式、上下文工程、企业架构 · [`ai-agent/2026-12-24.md`](ai-agent/2026-12-24.md)
+- [第 1 天](ai-agent/2026-12-24.md) · Agent 概念、规划模式、上下文工程、企业架构
   - Agent、Chatbot、Workflow、Copilot 有什么区别？
   - ReAct、Plan-and-Execute、Reflection、Tree-of-Thought 分别适合什么任务，代价是什么？
   - 上下文窗口快溢出时怎么处理？
