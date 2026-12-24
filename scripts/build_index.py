@@ -71,14 +71,13 @@ def collect() -> dict[str, list[dict]]:
 
 
 def render(by_dir: dict[str, list[dict]]) -> str:
-    total = sum(len(v) for v in by_dir.values())
-    lines = [f"共收录 {total} 期 · 四个方向循环更新：AI Agent → 具身智能 → 大模型 → 模型部署推理。", ""]
+    lines: list[str] = []
     for d, label, emoji in DIRECTIONS:
         items = by_dir.get(d) or []
         lines.append(f"### {emoji} {label}（`{d}/`）")
         lines.append("")
         if not items:
-            lines.append("_这个方向还没有收录，按轮换很快会到。_")
+            lines.append("_暂无收录_")
             lines.append("")
             continue
         for it in items:
