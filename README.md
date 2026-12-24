@@ -1,6 +1,6 @@
 # MagicAGI-DailyInterview
 
-每日一组 AI 岗位面经题：AI Agent · 具身智能 · 大模型 · 模型部署推理 · AI 图像与视频创作 · 多模态 · AI 数字人 七个方向轮换，每题附「面试速答」与「考点」。
+每日一组 AI 岗位面经题：AI Agent · 具身智能 · 大模型 · 模型部署推理 · AI 图像与视频创作 · 多模态 · AI 数字人 等方向，每题附「面试速答」与「考点」。
 
 素材来自《三年面试五年模拟》：[WeThinkIn/AIGC-Interview-Book](https://github.com/WeThinkIn/AIGC-Interview-Book)。
 
