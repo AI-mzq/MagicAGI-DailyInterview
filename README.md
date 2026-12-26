@@ -34,7 +34,12 @@
 
 ### 🔧 模型部署推理（`ai-infra/`）
 
-_暂无收录_
+- [第 4 天](ai-infra/2026-12-27.md) · 推理框架、PagedAttention、连续批处理、显存 OOM
+  - 什么是推理框架？它的核心功能有哪些？
+  - PagedAttention 的原理是什么？它解决了 KV Cache 的哪些浪费，又没解决什么？
+  - Prefill 和 Decode 阶段的瓶颈分别是什么？为什么要把它们分开优化？
+  - 连续批处理（Continuous Batching）解决了什么问题？和静态、动态批处理差在哪，代价是什么？
+  - 大模型推理显存 OOM 怎么排查和解决？
 
 ### 🎨 AI 图像与视频创作（`ai-image-video/`）
 
