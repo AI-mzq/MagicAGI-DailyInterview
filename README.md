@@ -61,7 +61,12 @@
 
 ### 🧑‍💻 AI 数字人（`digital-human/`）
 
-_暂无收录_
+- [第 7 天](digital-human/2026-12-30.md) · 数字人分类、音频驱动、长视频生成、实时交互链路
+  - 2D 数字人、3D 数字人和实时交互数字人有什么区别？
+  - ReferenceNet、Pose Encoder、ControlNet、Motion Module 各自起什么作用？
+  - 音频驱动说话人生成的一般 pipeline 是什么？
+  - 长时长音频驱动视频如何避免漂移、闪烁和身份丢失？
+  - 实时交互数字人的低延迟链路如何设计？
 <!-- INDEX:END -->
 
 ## 许可
