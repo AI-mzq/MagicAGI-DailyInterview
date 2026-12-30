@@ -9,6 +9,12 @@
 <!-- INDEX:START -->
 ### 🤖 AI Agent（`ai-agent/`）
 
+- [第 8 天](ai-agent/2026-12-31.md) · Function Calling、MCP、A2A、工具治理
+  - Function Calling、MCP、A2A 分别解决什么问题？
+  - 模型提出的函数调用怎样进入执行链路？
+  - MCP 的 Host、Client、Server 分别负责什么？
+  - 什么时候不应该使用 MCP 或 A2A？
+  - 企业内部 MCP Registry / Tool Gateway 应该如何设计？
 - [第 1 天](ai-agent/2026-12-24.md) · Agent 概念、规划模式、上下文工程、企业架构
   - Agent、Chatbot、Workflow、Copilot 有什么区别？
   - ReAct、Plan-and-Execute、Reflection、Tree-of-Thought 分别适合什么任务，代价是什么？
